@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MobiusHeisenberg.theorem_1",
+    "MobiusHeisenberg.lemma_2",
+    "MobiusHeisenberg.lemma_2_heisenberg",
+    "MobiusHeisenberg.lemma_3",
+    "MobiusHeisenberg.lemma_4",
+    "MobiusHeisenberg.lemma_5",
+    "MobiusHeisenberg.lemma_6",
+    "MobiusHeisenberg.corollary_7",
+    "MobiusHeisenberg.corollary_7_gevrey"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
